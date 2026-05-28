@@ -1,0 +1,153 @@
+{
+	"logReductionOptions": {
+		"o1": {
+			"name": "Drip irrigation of plants/shrubs",
+			"best": 4,
+			"worst": 4
+		},
+		"o2": {
+			"name": "Subsurface irrigation of plants/shrubs or grassed areas",
+			"best": 6,
+			"worst": 5
+		},
+		"o3": {
+			"name": "No public access during irrigation",
+			"best": 2,
+			"worst": 2
+		},
+		"o4": {
+			"name": "Cooking or processing of produce (eg cereal, wine grapes)",
+			"best": 7,
+			"worst": 5
+		},
+		"o5": {
+			"name": "Removal of skins from produce before consumption",
+			"best": 2,
+			"worst": 2
+		},
+		"o6": {
+			"name": "Drip irrigation of crops",
+			"best": 2,
+			"worst": 2
+		},
+		"o7": {
+			"name": "Drip irrigation of crops with limited to no ground contact (eg tomatoes)",
+			"best": 3,
+			"worst": 3
+		},
+		"o8": {
+			"name": "Drip irrigation of raised crops with no ground contact (eg apples, apricots, grapes)",
+			"best": 5,
+			"worst": 5
+		},
+		"o9": {
+			"name": "Subsurface irrigation of above ground crops",
+			"best": 4,
+			"worst": 4
+		},
+		"o10": {
+			"name": "Spray drift control (microsprinklers, anemometer systems, inward-throwing sprinklers, etc)",
+			"best": 1,
+			"worst": 1
+		},
+		"o11": {
+			"name": "Buffer zones (25-S30 m)",
+			"best": 1,
+			"worst": 1
+		},
+		"o12": {
+			"name": "Washing with water",
+			"best": 1,
+			"worst": 1
+		},
+		"o13": {
+			"name": "No public access during irrigation and limited contact after (until dry 1-4 hours) (eg food crop irrigation)",
+			"best": 3,
+			"worst": 3,
+			"default ": 3
+		},
+		"o14": {
+			"name": "Peracetic Acid (PAA)",
+			"best": 2,
+			"worst": 2,
+			"default ": 2.75
+		},
+		"o15": {
+			"name": "Performic Acid (PFA)",
+			"best": 3,
+			"worst": 2.5,
+			"default ": 2.75
+		},
+		"o16": {
+			"name": "NBS",
+			"best": 1,
+			"worst": 0.5,
+			"default ": 0.75
+		},
+		"o17": {
+			"name": "UV",
+			"best": 4,
+			"worst": 2,
+			"default ": 3
+		}
+	},
+	"routesOfExposureOptions": {
+		"o1": {
+			"name": "Garden irrigation",
+			"ExposureDose": 0.1,
+			"Frequency": 90
+		},
+		"o2": {
+			"name": "Municipal irrigation",
+			"ExposureDose": 1,
+			"Frequency": 50
+		},
+		"o3": {
+			"name": "Toilet flushing",
+			"ExposureDose": 0.01,
+			"Frequency": 1100
+		},
+		"o4": {
+			"name": "Washing machine use",
+			"ExposureDose": 0.01,
+			"Frequency": 100
+		},
+		"o5": {
+			"name": "Fire Fighting",
+			"ExposureDose": 20,
+			"Frequency": 50
+		}
+	},
+	"IFactors": {
+		"f1": {
+			"name": "Rotavirus",
+			"alpha": 0.253,
+			"beta": 0.426,
+			"RatioIllness": 0.88,
+			"DALY": 0.014,
+			"SusceptibilityFraction": 0.06,
+			"DoseResponseConstant": 0.0,
+			"model": "exponential"
+		},
+		"f2": {
+			"name": "Campylobacter",
+			"alpha": 0.145,
+			"beta": 7.58,
+			"RatioIllness": 0.3,
+			"DALY": 0.0046,
+			"SusceptibilityFraction": 1.0,
+			"DoseResponseConstant": 0.0,
+			"model": "exponential"
+		},
+		"f3": {
+			"name": "Cryptosporidium",
+			"alpha": 0.101,
+			"beta": 0.357,
+			"RatioIllness": 0.7,
+			"DALY": 0.0015,
+			"SusceptibilityFraction": 1.0,
+			"DoseResponseConstant": 0.059,
+			"model": "beta-poisson"
+		}
+	}
+}

@@ -1,0 +1,15 @@
+# Core dependencies for QMRA-SWMM (Quantitative Microbial Risk Assessment with SWMM)
+# Tested with Python 3.10+
+
+numpy>=1.23
+pandas>=1.5
+scipy>=1.9
+matplotlib>=3.6
+pyshp>=2.3          # shapefile
+swmmtoolbox>=0.9    # SWMM .out reader (https://github.com/glewis1/swmmtoolbox)
+openpyxl>=3.0       # Excel report writing (xlsx)
+# tkinter is part of the standard library (python3-tk on Debian/Ubuntu)
+
+# Optional but recommended for full functionality
+# shapely>=2.0      # geometric operations if extending map features
+# pyproj            # CRS handling for advanced shapefile work
